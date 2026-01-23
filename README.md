@@ -5,19 +5,19 @@ An intelligent crop recommendation system using Machine Learning and real-time w
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🔍 Predicts the most suitable crop using real-time weather (via OpenWeatherMap API)
-- 🧪 Recommends fertilizers based on crop-specific NPK requirements
-- 🌦 Live input for temperature, humidity, and rainfall using city name
-- 📊 Visualizations for crop distribution and nutrient requirements
-- 🧠 Trained ML model with 99% accuracy (RandomForestClassifier)
-- 💡 Simple, interactive UI using Streamlit
-- 💾 Local CSV-based fertilizer database
+-  Predicts the most suitable crop using real-time weather (via OpenWeatherMap API)
+-  Recommends fertilizers based on crop-specific NPK requirements
+-  Live input for temperature, humidity, and rainfall using city name
+-  Visualizations for crop distribution and nutrient requirements
+-  Trained ML model with 99% accuracy (RandomForestClassifier)
+-  Simple, interactive UI using Streamlit
+-  Local CSV-based fertilizer database
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 - **Language:** Python
 - **ML Libraries:** Scikit-learn, Pandas, NumPy
@@ -28,7 +28,7 @@ An intelligent crop recommendation system using Machine Learning and real-time w
 
 ---
 
-## 📂 Dataset Info
+##  Dataset Info
 
 Features used:
 
@@ -43,7 +43,7 @@ Features used:
 
 ---
 
-## ⚙️ How to Run Locally
+##  How to Run Locally
 
 1. **Clone the repository**
  
@@ -59,7 +59,14 @@ streamlit run app.py
 
 ---
 
-## 🙌 Acknowledgments
+##  Acknowledgments
 
 - Dataset from [Kaggle or source]
 - Weather API by [OpenWeatherMap](https://openweathermap.org/)
+
+  
+ ## Live Demo
+
+The application is deployed on Render and can be accessed here:
+
+Live URL: https://smart-crop-recommendation-5.onrender.com/
